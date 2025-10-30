@@ -1,0 +1,256 @@
+/* Modern clean styling — полностью новая схема цветов и классы.
+   Вдохновлено минималистичным и контрастным подходом. */
+
+:root{
+  --bg: #0f1724;
+  --card: #0b1220;
+  --muted: #98a0b3;
+  --accent1: #00bfa6; /* свежий зелёно-бирюзовый акцент */
+  --accent2: #0ea5ff; /* голубой акцент для ссылок */
+  --glass: rgba(255,255,255,0.03);
+  --radius: 14px;
+  --maxw: 1200px;
+}
+
+html{
+scroll-behavior: smooth;}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #e6eef8;
+  background: linear-gradient(180deg,#071022 0%, #071a2f 100%);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+  -webkit-text-size-adjust:100%;
+}
+
+.wrap{
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+main{
+  overflow: hidden;
+}
+
+/* Header */
+.site-header{
+  position: sticky;
+  top:0;
+  z-index:100;
+  backdrop-filter: blur(6px);
+  background: linear-gradient(90deg, rgba(2,6,23,0.6), rgba(4,10,30,0.6));
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+
+.site-header .wrap{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding: 18px 0;
+}
+
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand-logo{height:40px;width:auto}
+.brand-name{font-weight:700;letter-spacing:0.3px; font-size: 32px;}
+
+/* Nav */
+.main-nav{display:flex;gap:18px;align-items:center}
+.main-nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600}
+.main-nav a:hover{color:white;background:rgba(255,255,255,0.03)}
+.btn-try{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#ffffff !important;padding:8px 14px;border-radius:10px}
+.burger{display:none;background:none;border:0;color:var(--muted);font-size:20px;cursor:pointer}
+
+/* Hero */
+.hero-section{padding:80px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1fr 380px;gap:32px;align-items:start}
+.hero-left h1{font-size:38px;line-height:1.05;color:white;margin-bottom:12px}
+.hero-left p{color:var(--muted);margin-bottom:18px;font-size:16px}
+.hero-ctas{display:flex;gap:12px}
+.primary{display:inline-block;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#021122;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700}
+.ghost{display:inline-block;border:1px solid rgba(255,255,255,0.06);padding:10px 16px;border-radius:12px;color:var(--muted);text-decoration:none}
+
+/* Card quote */
+.card-quote{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+.card-quote h4{color:var(--accent2);margin-bottom:6px}
+.card-quote p{color:var(--muted);margin-bottom:12px}
+.small-btn{display:inline-block;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,0.02);color:var(--accent1);text-decoration:none}
+
+/* Solutions */
+.solutions{padding:48px 0}
+.solutions h2{color:var(--accent2);margin-bottom:20px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:var(--glass);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+.tile-icon{font-size:26px;margin-bottom:8px}
+.tile h3{color:#fff;margin-bottom:8px}
+.tile p{color:var(--muted);font-size:14px}
+
+/* Bitrix features */
+.bitrix-features-2{padding:40px 0;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent)}
+.features-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;color:var(--muted);list-style:none;padding-left:0}
+
+/* Industries */
+.industries-2{padding:40px 0}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card{background:rgba(255,255,255,0.02);padding:18px;border-radius:10px;color:#dbeeff;font-weight:600}
+
+/* Testimonials */
+.testimonials{padding:40px 0}
+.test-grid{display:flex;gap:12px}
+.test-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;flex:1}
+.test-card .meta{color:var(--muted);margin-top:12px;font-size:13px}
+
+/* Pricing image */
+.pricing{padding:40px 0}
+.pricing-image img{width:100%;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+/* === Creative bottom block === */
+.connect{
+  position: relative;
+  padding: 72px 0 64px;
+  isolation: isolate;
+}
+
+/* декоративные элементы */
+.connect .decor .blob{
+  position:absolute; inset:auto; filter: blur(60px); opacity:.45; pointer-events:none;
+}
+.connect .decor .b1{ width:420px; height:420px; border-radius:50%;
+  background: radial-gradient(closest-side, var(--accent2), transparent 70%);
+  top:-120px; right:-120px; animation: float1 12s ease-in-out infinite;
+}
+.connect .decor .b2{ width:360px; height:360px; border-radius:50%;
+  background: radial-gradient(closest-side, var(--accent1), transparent 70%);
+  bottom:-120px; left:-120px; animation: float2 13s ease-in-out infinite;
+}
+.connect .decor .grid{
+  position:absolute; inset:0; background:
+    linear-gradient(transparent 95%, rgba(255,255,255,.03) 95%) 0 0/ 24px 24px,
+    linear-gradient(90deg, transparent 95%, rgba(255,255,255,.03) 95%) 0 0/ 24px 24px;
+  mask-image: radial-gradient(70% 70% at 100% 0%, black, transparent 70%);
+  pointer-events:none;
+  opacity:.4;
+}
+
+/* сетка */
+.connect-grid{
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 24px;
+}
+
+/* общие карточки */
+.card{
+  background: var(--glass);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: calc(var(--radius) + 4px);
+  box-shadow: 0 20px 50px rgba(0,0,0,.35);
+}
+
+/* стеклянная форма */
+.glass{
+  backdrop-filter: blur(10px);
+}
+.form-card{ padding: 26px; }
+.form-card h2{ font-size:28px; margin-bottom:8px; color:#fff; }
+.form-card .lead{ color:var(--muted); margin-bottom:18px; }
+
+/* красивые флоат-лейблы */
+.contact-form.fancy .fl{ position:relative; display:block; margin-bottom:14px; }
+.contact-form.fancy .fl > span{
+  position:absolute; top:10px; left:12px; font-size:14px; color:var(--muted);
+  transition: transform .15s ease, opacity .15s ease, top .15s ease, font-size .15s ease;
+  pointer-events:none;
+}
+.contact-form.fancy input,
+.contact-form.fancy textarea{
+  width:100%; background: rgba(255,255,255,0.02); color:#eaf2ff;
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:12px; padding:14px 12px; outline:none;
+}
+.contact-form.fancy input:focus,
+.contact-form.fancy textarea:focus{ border-color: rgba(255,255,255,0.18); }
+.contact-form.fancy input:not(:placeholder-shown) + *,
+.contact-form.fancy textarea:not(:placeholder-shown) + *{ /* nothing */ }
+
+/* сдвиг заголовка при фокусе/вводе */
+.contact-form.fancy input:focus ~ span,
+.contact-form.fancy input:not(:placeholder-shown) ~ span,
+.contact-form.fancy textarea:focus ~ span,
+.contact-form.fancy textarea:not(:placeholder-shown) ~ span{
+  top:-9px; background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  font-size:12px;
+}
+
+/* кнопки действий */
+.actions{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:6px; }
+.submit-primary.xl{ padding:14px 18px; border-radius:12px; font-size:15px; }
+.quick-call, .quick-mail{
+  display:inline-block; text-decoration:none; padding:10px 12px; border-radius:10px;
+  border:1px dashed rgba(255,255,255,0.15); color:#e6eef8;
+}
+.quick-call:hover, .quick-mail:hover{ background: rgba(255,255,255,0.04); }
+
+/* инфо-карточка */
+.info-card{ padding: 22px; display:flex; flex-direction:column; gap:16px; }
+.brand-line{ display:flex; gap:12px; align-items:center; }
+.mini-logo{ width:40px; height:40px; }
+.muted{ color: var(--muted); }
+
+.info-list{ list-style:none; padding:0; margin:0; display:grid; gap:8px; }
+.info-list li{ display:flex; gap:8px; }
+.info-list li span{ width:88px; color:var(--muted); }
+.info-list a{
+  color: #fff;
+}
+
+.badges{ display:flex; flex-wrap:wrap; gap:8px; }
+.badge{
+  padding:8px 10px; border-radius:999px; font-weight:700; font-size:12px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  border:1px solid rgba(255,255,255,0.07);
+}
+
+.stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.s{ padding:12px; border-radius:12px; background: rgba(255,255,255,0.03); text-align:center; }
+.s .k{ font-size:22px; font-weight:800; color:#fff; line-height:1; }
+.s .d{ font-size:12px; color:var(--muted); }
+
+.tiny-note{ font-size:13px; color:var(--muted); }
+
+/* анимации */
+@keyframes float1 { 0%,100%{ transform: translateY(0) } 50%{ transform: translateY(16px) } }
+@keyframes float2 { 0%,100%{ transform: translateX(0) } 50%{ transform: translateX(14px) } }
+
+/* адаптив */
+@media (max-width:980px){
+  .connect-grid{ grid-template-columns:1fr; }
+  .stats{ grid-template-columns:repeat(3,1fr); }
+}
+@media (max-width:620px){
+  .stats{ grid-template-columns:1fr 1fr; }
+  .info-list li span{ width:84px; }
+}
+
+
+
+.site-footer{padding:18px 0;border-top:1px solid rgba(255,255,255,0.02);margin-top:40px}
+.footer-grid{display:flex;justify-content:space-between;align-items:center;color:var(--muted)}
+.footer-links a{color:var(--muted);text-decoration:none;margin-left:18px}
+
+/* Responsive */
+@media(max-width:980px){
+  .grid-3{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .main-nav{display:none}
+  .burger{display:block}
+  .main-nav.open{position:absolute;top:64px;left:0;right:0;background:rgba(2,6,23,0.9);display:flex;flex-direction:column;padding:12px;gap:8px}
+}
